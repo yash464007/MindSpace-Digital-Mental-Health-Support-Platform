@@ -393,7 +393,7 @@ We welcome contributions from the community! Please read our [Contributing Guide
 - **Email Support**: mindspace.v1.1@gmail.com
 
 ### For Developers
-- **Developer Support**: Saurabhtbj143@outlook.com
+- **Developer Support**: yashbadgujar464@gmail.com
 
 ---
 
@@ -406,7 +406,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 🏆 Acknowledgments
 
 ### Team: MindSpace Warriors
-- **Project Lead & Project Manager**: Brajabehari Pal ---  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/brajabehari-pal-b697ba298/)
+- **Project Lead & Project Manager**: Yash Badgujar 
 - **Frontend & Backend Developer**: Saurabh Kumar --- [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saurabhtbj1201/)
 - **AI/ML Specialist & Database**: Sanjay Bhatti --- [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sanjay-bhatti/)
 - **Research & Documentation**: Sneha Sharma --- *(LinkedIn to be added)*
